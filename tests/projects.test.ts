@@ -7,23 +7,27 @@ import {
   parseProjectFrontmatter,
 } from "../app/utils/projects";
 
-test("the published catalogue has four illustrated case studies and three featured projects", async () => {
+test("the published catalogue has seven illustrated case studies and four featured projects", async () => {
   const projects = await getAllProjects();
-  expect(projects).toHaveLength(4);
-  expect(projects.map((project) => project.slug)).not.toContain(
-    "consent-aware-ehr-data-exchange"
-  );
-  expect(projects.map((project) => project.slug)).not.toContain(
-    "healthcare-consent-management-dashboard"
-  );
+  expect(projects).toHaveLength(7);
+  expect(projects.map((project) => project.group)).toEqual([
+    "research",
+    "professional",
+    "professional",
+    "independent",
+    "independent",
+    "independent",
+    "independent",
+  ]);
   expect(
     projects
       .filter((project) => project.featured)
       .map((project) => project.slug)
   ).toEqual([
+    "consent-aware-ehr-data-exchange",
+    "healthcare-consent-management-dashboard",
+    "luxebbq",
     "x509-trust",
-    "english-speaking-coach",
-    "job-application-tracker",
   ]);
   expect((await getPublishedProjectSlugs()).sort()).toEqual(
     projects.map((project) => project.slug).sort()
@@ -55,6 +59,12 @@ test("project content preserves deployment and historical attribution boundaries
     label: "Catalogue module source",
     href: "https://github.com/swantrace/luxebbq-custom-specific-module",
   });
+
+  const healthcare = await getProjectBySlug(
+    "healthcare-consent-management-dashboard"
+  );
+  expect(healthcare?.frontmatter.sourceVisibility).toBe("private");
+  expect(healthcare?.frontmatter.github).toBeNull();
 
   const tracker = await getProjectBySlug("job-application-tracker");
   expect(tracker?.frontmatter.demo).toBeNull();

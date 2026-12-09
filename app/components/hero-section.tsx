@@ -1,3 +1,4 @@
+import { cv } from "../data/cv";
 import { url } from "../utils/url";
 
 export const HeroSection = () => {
@@ -12,16 +13,20 @@ export const HeroSection = () => {
             I'm Fred Hong
           </h1>
           <p className="mt-4 text-2xl font-semibold tracking-tight sm:text-3xl">
-            Senior full-stack engineer.
+            {cv.headline}
+          </p>
+          <p className="text-base-content/75 mt-2 text-base font-medium">
+            {cv.specialization}
           </p>
           <p className="text-base-content/75 mt-6 max-w-2xl text-base leading-relaxed sm:text-lg">
-            I design and deliver complex web applications with React,
-            TypeScript, and Node.js. My 8+ years of experience span frontend
-            engineering, healthcare interoperability, security, and AI
-            applications.
+            {cv.summary}
+          </p>
+          <p className="text-base-content/75 mt-3 max-w-2xl leading-relaxed">
+            I'm particularly interested in building reliable software and
+            making healthcare systems work together securely.
           </p>
           <p className="text-base-content/60 mt-3 text-sm leading-relaxed sm:text-base">
-            Available for long-term full-time opportunities.
+            {cv.availability}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <contact-form
@@ -37,6 +42,9 @@ export const HeroSection = () => {
                 Let's connect <span aria-hidden="true">↗</span>
               </a>
             </contact-form>
+            <a className="btn btn-outline" href={url("/cv")}>
+              View resume <span aria-hidden="true">→</span>
+            </a>
             <a className="btn btn-outline" href={url("/projects")}>
               View my work <span aria-hidden="true">→</span>
             </a>

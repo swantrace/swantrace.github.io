@@ -1,9 +1,12 @@
 // Curated from the supplied resume records; review notes and private evidence are omitted.
 export const cv = {
   name: "Fred Hong",
-  headline: "Senior full-stack engineer",
+  headline: "Full Stack Software Engineer",
+  specialization: "Healthcare Interoperability · Application Integration",
   summary:
-    "I build web applications and integration tools, with experience across frontend systems, healthcare interoperability, and e-commerce. My work spans React interfaces, Node.js APIs, FHIR consent workflows, and Shopify integrations.",
+    "I build web applications, APIs, and integration solutions using TypeScript, React, and Node.js. My background spans commercial healthcare and e-commerce applications, FHIR-based research, and consent-aware health data exchange.",
+  availability:
+    "Canadian citizen · Open to relocation across Canada · Expected on-site or hybrid availability from early April 2027; earlier remote start subject to employer requirements."
   experiences: [
     {
       id: "shift",
@@ -16,9 +19,9 @@ export const cv = {
       summary:
         "Contributed across application development, integrations, and deployment for healthcare interoperability demonstrations connecting FHIR servers, privacy services, and EHR-facing applications.",
       primaryWork: [
-        "Implemented interoperability workflows using Medplum, REST-hook FHIR Subscriptions, and SMART on FHIR.",
-        "Extended a Medplum SMART application with interactive consent and security-labeling workflows, replacing terminal-oriented demonstrations with a user-facing application flow.",
-        "Integrated consent-decision, security-labeling, and batch-processing services across multi-service FHIR demonstrations.",
+        "Adapted an EHR-to-EHR demonstration using Medplum, SMART on FHIR, patient context, consent decisions, and FHIR transactions.",
+        "Enhanced notification worker compatibility across FHIR R4/R5-style payloads and server implementations, applying JSON Patch to security metadata.",
+        "Contributed PostgreSQL schemas, migrations, and seed data using Drizzle; integrated consent and security-labelling services.",
         "Containerized and deployed partner-facing demonstration environments using Docker and Fly.io.",
       ],
     },
@@ -27,15 +30,15 @@ export const cv = {
       company: "Arizona State University",
       role: "Research Consultant",
       startDate: "2023-08",
-      endDate: "2024-12",
-      displayDates: "Aug 2023 - Dec 2024",
+      endDate: "2024-08",
+      displayDates: "Aug 2023 - Aug 2024",
       context: "Contract · Part-time · Remote",
       summary:
-        "Contributed to multidisciplinary research on FHIR-based digital consent, questionnaires, and clinical-research enrollment.",
+        "Contributed technical modelling and software implementation to multidisciplinary FHIR-based consent research.",
       primaryWork: [
-        "Developed React and Next.js interfaces for capturing and managing consent forms and questionnaire responses.",
-        "Modeled reusable FHIR profiles, extensions, terminology, and value sets using FHIR Shorthand and SUSHI.",
-        "Contributed data mapping, FHIR artifacts, and Implementation Guide generation, and co-authored two publications on pediatric and research-consent workflows.",
+        "Developed Angular and TypeScript patient portal components for consent controls and previews; integrated clinical decision support requests and FHIR patient data retrieval.",
+        "Modelled FHIR R5 profiles, extensions, terminology, and value sets using FHIR Shorthand and SUSHI.",
+        "Contributed data mapping and implementation guides to a peer-reviewed journal article and a research preprint on FHIR consent.",
       ],
     },
     {
@@ -47,11 +50,10 @@ export const cv = {
       displayDates: "Jan 2023 - Jul 2023",
       context: "Contract · Part-time · Remote · Vancouver, BC",
       summary:
-        "Built Shopify embedded applications combining merchant-facing React interfaces with platform APIs and backend services.",
+        "Contributed frontend features to existing Shopify embedded applications.",
       primaryWork: [
-        "Built application features using React, Shopify Polaris, App Bridge, and GraphQL.",
-        "Connected frontend workflows to an Elixir/Phoenix backend, supported Docker-based development, and troubleshot integrations across application layers.",
-        "Introduced a monorepo structure to make shared modules easier to reuse across application surfaces.",
+        "Developed merchant-facing Bundle configuration and conditional product selection using React and Shopify APIs.",
+        "Implemented authenticated Wishlist modal interactions and integrated JavaScript and TypeScript assets into existing storefront rendering.",
       ],
     },
     {
@@ -61,13 +63,15 @@ export const cv = {
       startDate: "2022-01",
       endDate: "2022-12",
       displayDates: "Jan 2022 - Dec 2022",
-      context: "React · Redux · Node.js · GraphQL · AWS",
+      context: "Contract · Full-time",
       summary:
         "Contributed full-stack features to a production, multi-tenant healthcare application supporting patient consent and administrative workflows in an AWS serverless environment.",
       primaryWork: [
-        "Implemented selected GraphQL schemas and resolvers for validation, pagination, search, authorization, tenant isolation, and S3-backed document workflows.",
-        "Strengthened automated testing with CodeceptJS and Playwright, including CI-specific timeout handling and trace capture for diagnosing failures.",
-        "Led the Webpack-to-Vite migration, reducing GitHub Actions build time from 8 minutes to 2 minutes and improving the local development feedback loop.",
+        "Refactored React and TypeScript state management using Redux Toolkit, RTK Query, local state, and URL search parameters.",
+        "Implemented GraphQL queries, mutations, resolvers, and API tests for search, reporting, bulk operations, and patient preferences.",
+        "Implemented organization-scoped access checks, DynamoDB pagination, and transactional writes for multilingual consent forms.",
+        "Added and maintained automated tests within an existing CodeceptJS and Playwright framework.",
+        "Led the migration from Create React App and Webpack to Vite across two frontend applications; the GitHub Actions deployment workflow duration decreased from approximately eight minutes to two minutes.",
       ],
     },
     {
@@ -82,8 +86,8 @@ export const cv = {
         "Helped build a custom Shopify commerce platform spanning an interactive storefront, administration tools, and catalogue management.",
       primaryWork: [
         "Developed product filtering, comparison, and guided-selection experiences using Web Components, GraphQL, and Shopify APIs.",
-        "Built Next.js and Node.js administration tools with bulk CSV and metafield workflows, reducing repetitive catalogue maintenance time by an estimated 40% or more.",
-        "Created reusable Shopify OAuth middleware with HMAC validation, state and nonce protection, session persistence, and authenticated API access.",
+        "Built Next.js and Node.js administration tools for product specifications, bulk CSV operations, and metafield workflows.",
+        "Implemented Shopify OAuth integration, bulk GraphQL reads, file streams, and rate-limit-aware batch operations.",
       ],
     },
     {
@@ -99,8 +103,40 @@ export const cv = {
       primaryWork: [
         "Troubleshot JavaScript, Liquid, DOM lifecycle, and theme–app compatibility issues in live merchant storefronts.",
         "Built reusable integration scripts and a vanilla JavaScript helper using DOM events and MutationObserver for dynamically rendered storefront content.",
-        "Documented reusable implementation patterns and improved troubleshooting practices, helping reduce resolution time for recurring issues by an estimated 30%.",
+        "Reimplemented client-side scripts for two Shopify apps in vanilla JavaScript to remove jQuery dependencies and documented reusable troubleshooting patterns.",
       ],
+    },
+    {
+      id: "ido",
+      company: "IDO Media",
+      role: "Web Developer",
+      startDate: "2015-01",
+      endDate: "2017-06",
+      displayDates: "Jan 2015 - Jun 2017",
+      context: "Full-time · Web development and operations",
+      summary:
+        "Developed and maintained WordPress websites and supported web operations.",
+      primaryWork: [
+        "Developed custom WordPress functionality, including REST API extensions, ratings, and push notifications.",
+        "Maintained company and client websites, hosting, migrations, and backups.",
+      ],
+    },
+  ],
+  education: [
+    {
+      institution: "Arizona State University",
+      degree: "Master of Computer Science",
+      year: "2024",
+    },
+    {
+      institution: "Red River College (now RRC Polytech)",
+      degree: "College Diploma in Web Development",
+      year: "2014",
+    },
+    {
+      institution: "Tianjin University of Finance and Economics",
+      degree: "Bachelor of Science in Statistics",
+      year: "2010",
     },
   ],
   skillCategories: [
@@ -114,9 +150,9 @@ export const cv = {
         "CSS3",
         "React",
         "Next.js",
-        "Redux / Redux Toolkit",
-        "TanStack Query",
-        "Tailwind CSS",
+        "Redux Toolkit",
+        "RTK Query",
+        "Angular",
         "Web Components / Haunted",
       ],
     },
@@ -125,13 +161,8 @@ export const cv = {
       label: "Backend & APIs",
       skills: [
         "Node.js",
-        "Express",
-        "Hono",
         "REST APIs",
         "GraphQL / Apollo",
-        "BullMQ",
-        "Idempotent Background Workflows",
-        "Retry Handling",
       ],
     },
     {
@@ -140,9 +171,7 @@ export const cv = {
       skills: [
         "SQL",
         "PostgreSQL",
-        "PostgreSQL Query Optimization",
         "DynamoDB",
-        "Redis",
         "Drizzle ORM",
       ],
     },
@@ -152,14 +181,13 @@ export const cv = {
       skills: [
         "AWS",
         "Amazon S3",
+        "Amazon Cognito",
+        "Fly.io",
         "Docker",
         "Git",
         "GitHub Actions",
         "CI/CD",
         "Vite",
-        "Monorepo Development",
-        "pnpm Workspaces",
-        "Turborepo",
       ],
     },
     {
@@ -167,8 +195,7 @@ export const cv = {
       label: "Testing & Reliability",
       skills: [
         "Playwright",
-        "Vitest",
-        "React Testing Library",
+        "CodeceptJS",
         "Unit Testing",
         "Integration Testing",
         "Production Debugging and Troubleshooting",
@@ -186,9 +213,11 @@ export const cv = {
         "HL7 FHIR R4/R5",
         "SMART on FHIR",
         "FHIR Shorthand / SUSHI",
+        "FHIRPath",
+        "Medplum",
+        "HAPI FHIR",
         "FHIR Subscriptions",
         "FHIR Security Labels",
-        "Clinical Quality Language (CQL)",
         "CDS Hooks",
         "Healthcare Consent Systems",
       ],
@@ -203,9 +232,19 @@ export const cv = {
       ],
     },
     {
-      id: "ai-applications",
-      label: "AI Applications",
-      skills: ["LLM Application Development", "Structured AI Outputs"],
+      id: "independent-projects",
+      label: "Independent and Collaborative Project Technologies",
+      skills: [
+        "UDAP",
+        "X.509 / PKI",
+        "Hono / HonoX",
+        "Redis",
+        "SQLite / libSQL",
+        "BullMQ",
+        "LiveKit",
+        "LLM Application Development",
+        "Vitest",
+      ],
     },
   ],
   publications: [
@@ -213,8 +252,8 @@ export const cv = {
       id: "pediatric-consent-on-fhir-2024",
       title: "Pediatric Consent on FHIR",
       year: 2024,
-      kind: "Journal article",
-      venue: "Applied Clinical Informatics",
+      kind: "Peer-reviewed journal article",
+      venue: "Applied Clinical Informatics, 15(2), 342–356",
       authors: [
         {
           name: "Voronov, A.",
@@ -229,6 +268,10 @@ export const cv = {
           isCandidate: false,
         },
         {
+          name: "Soliz, M.",
+          isCandidate: false,
+        },
+        {
           name: "Hong, Q.",
           isCandidate: true,
         },
@@ -239,14 +282,14 @@ export const cv = {
         "FHIR Shorthand artifacts",
         "FHIR Implementation Guide generation",
       ],
-      url: "https://www.researchgate.net/publication/379145083_Pediatric_Consent_on_FHIR",
+      url: "https://doi.org/10.1055/a-2291-1482",
     },
     {
       id: "informed-research-consent-framework-2024",
       title: "Informed Research Consent Framework and FHIR Validation",
       year: 2024,
-      kind: "Research contribution",
-      venue: null,
+      kind: "Research preprint (SSRN)",
+      venue: "SSRN",
       authors: [
         {
           name: "Eluru, M.",
@@ -271,7 +314,7 @@ export const cv = {
         "FHIR Shorthand artifacts",
         "FHIR Implementation Guide generation",
       ],
-      url: "https://www.researchgate.net/publication/381723054_Informed_Research_Consent_Framework_and_Fhir_Validation",
+      url: "https://doi.org/10.2139/ssrn.4875644",
     },
   ],
 } as const;

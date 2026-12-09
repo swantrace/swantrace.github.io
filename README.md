@@ -6,8 +6,8 @@ The site is designed to give hiring teams more than a list of technologies. It c
 
 ## What the site includes
 
-- A focused home page with featured work, recent writing, skills, and contact links
-- Markdown-powered project case studies at `/projects/[slug]`
+- A focused home page with featured work, selected technical writing, a resume link, and contact links
+- Markdown-powered project case studies at `/projects/[slug]`, grouped by professional work, research, and independent projects
 - A technical blog with tags, drafts, syntax highlighting, KaTeX, and interactive examples
 - Static-site generation suitable for GitHub Pages
 - Draft filtering so unfinished posts and projects are not included in production output

@@ -28,6 +28,7 @@ declare global {
     image: string | null;
     imageAlt: string | null;
     category: string | null;
+    group: "professional" | "research" | "independent";
     status: string | null;
     role: string | null;
     demoNote: string | null;

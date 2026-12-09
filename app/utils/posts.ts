@@ -124,22 +124,24 @@ export async function getPublishedPostSlugs(): Promise<string[]> {
   return publishedSlugs;
 }
 
-/**
- * Get recent posts for homepage display
- */
-export function getRecentPosts(count: number = 3): PostMeta[] {
+/** Return explicitly curated, published articles in editorial order. */
+export function getSelectedPosts(): PostMeta[] {
+  const selectedSlugs = [
+    "trust-community-selection-in-fhir-udap",
+    "building-x509-trust-certificate-chain-and-revocation-validation-in-nodejs",
+  ];
   try {
     const postsJsonPath = path.join(process.cwd(), "public", "posts.json");
-    const postsData = JSON.parse(
+    const posts: PostMeta[] = JSON.parse(
       require("fs").readFileSync(postsJsonPath, "utf-8")
     );
-    return postsData
-      .sort((a: PostMeta, b: PostMeta) => {
-        return (
-          new Date(b.date || 0).getTime() - new Date(a.date || 0).getTime()
-        );
-      })
-      .slice(0, count);
+    const published = new Map(
+      posts.filter((post) => !post.draft).map((post) => [post.slug, post])
+    );
+    return selectedSlugs.flatMap((slug) => {
+      const post = published.get(slug);
+      return post ? [post] : [];
+    });
   } catch (error) {
     console.warn("Could not load posts.json:", error);
     return [];

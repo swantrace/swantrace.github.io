@@ -21,7 +21,7 @@ export const Header = ({ path }: { path: string }) => (
           Fred Hong
         </span>
         <span className="text-base-content/60 hidden text-sm lg:block">
-          Senior full-stack engineer
+          Full Stack Software Engineer
         </span>
       </span>
     </a>

@@ -7,13 +7,14 @@ demo: "https://english-speaking-coach-2.vercel.app/"
 demoNote: "The hosted app is a personal-use environment. Sign-in and configured services may be required; full functionality is not guaranteed for every visitor."
 image: "/images/projects/english-speaking-coach.svg"
 imageAlt: "Abstract audio waveform connected to a separate language-analysis flow."
-category: "AI application"
+category: "Independent AI application"
+group: independent
 status: "Active personal project"
 role: "Full-stack design and implementation"
-featured: true
+featured: false
 draft: false
 sourceVisibility: public
-order: 2
+order: 5
 ---
 
 ## At a glance

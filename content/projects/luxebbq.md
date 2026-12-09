@@ -10,14 +10,15 @@ links:
     href: "https://luxebbq.ca/"
 image: "/images/projects/luxebbq.svg"
 imageAlt: "Abstract catalogue data flowing through a product-selection funnel into connected product groups."
-category: "Client work"
+category: "Commercial client work"
+group: professional
 status: "Historical implementation"
 role: "Requirements, solution design, and full-stack development"
 sourceNote: "Historical case study. The client used the custom solution for approximately two years before migrating to Shopify's native Search & Discovery. The current client website is a reference, not a live demonstration of my implementation."
-featured: false
+featured: true
 draft: false
 sourceVisibility: public
-order: 4
+order: 3
 ---
 
 ## At a glance

@@ -2,7 +2,7 @@
 title: "Trust Community Selection in FHIR UDAP: Bridging the Gap Between Discovery and Registration"
 date: "2026-11-01"
 tags: ["fhir", "udap", "tefca", "x509", "security"]
-topic: null
+topic: ["Trusted Data Exchange", 1]
 draft: false
 excerpt: "An architectural proposal for preserving trust-community context between UDAP discovery and registration when communities share certificate authorities."
 ---

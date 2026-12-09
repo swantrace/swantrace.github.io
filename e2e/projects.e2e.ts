@@ -1,39 +1,37 @@
 import { expect, test } from "@playwright/test";
 
 const cases = [
+  ["consent-aware-ehr-data-exchange", "Consent-Aware EHR-to-EHR Data Exchange"],
+  ["healthcare-consent-management-dashboard", "Healthcare Consent Application"],
+  ["luxebbq", "Luxe BBQ — Product Discovery & Catalogue Management"],
   ["x509-trust", "x509-trust"],
   ["english-speaking-coach", "English Speaking Coach"],
   ["job-application-tracker", "Job Application Tracker"],
-  ["luxebbq", "Luxe BBQ — Product Discovery & Catalogue Management"],
+  ["personal-portfolio", "Personal Portfolio & Technical Publishing Platform"],
 ];
 
-test("featured work and all four project pages expose the intended links", async ({
+test("featured work and all project pages expose the intended links", async ({
   page,
 }) => {
   // Allow the complete multi-page workflow to finish on slower browser engines.
   test.setTimeout(60_000);
   await page.goto("/");
   const featured = page.locator("#projects .portfolio-card");
-  await expect(featured).toHaveCount(3);
-  for (let index = 0; index < 3; index++) {
+  await expect(featured).toHaveCount(4);
+  for (let index = 0; index < 4; index++) {
     await expect(featured.nth(index).getByRole("heading")).toHaveText(
       cases[index][1]
     );
   }
   await page.goto("/projects");
-  await expect(page.locator(".portfolio-card")).toHaveCount(4);
-  expect(
-    (
-      await page.request.get("/projects/consent-aware-ehr-data-exchange")
-    ).status()
-  ).toBe(404);
-  expect(
-    (
-      await page.request.get(
-        "/projects/healthcare-consent-management-dashboard"
-      )
-    ).status()
-  ).toBe(404);
+  await expect(page.locator(".portfolio-card")).toHaveCount(7);
+  for (const label of [
+    "Professional & Client Work",
+    "Research & Interoperability",
+    "Independent Projects",
+  ]) {
+    await expect(page.getByRole("region", { name: label })).toBeVisible();
+  }
   const cover = await page.locator(".project-cover").first().boundingBox();
   expect(cover).not.toBeNull();
   if (cover) {
@@ -55,6 +53,11 @@ test("featured work and all four project pages expose the intended links", async
         illustration.evaluate((image: HTMLImageElement) => image.naturalWidth)
       )
       .toBeGreaterThan(0);
+    if (slug === "healthcare-consent-management-dashboard") {
+      await expect(page.getByRole("link", { name: "View source" })).toHaveCount(
+        0
+      );
+    }
     if (slug === "luxebbq") {
       await expect(
         page.getByRole("link", { name: "Current client website" })

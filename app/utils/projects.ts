@@ -33,6 +33,10 @@ export function parseProjectFrontmatter(
     image: data.image || null,
     imageAlt: data.imageAlt || null,
     category: data.category || null,
+    group:
+      data.group === "professional" || data.group === "research"
+        ? data.group
+        : "independent",
     status: data.status || null,
     role: data.role || null,
     demoNote: data.demoNote || null,

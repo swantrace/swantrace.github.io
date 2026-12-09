@@ -55,7 +55,7 @@ for (const width of [1440, 768, 390, 320]) {
     await expect(
       page.getByRole("heading", { name: "Projects", exact: true })
     ).toBeVisible();
-    await expect(page.locator(".portfolio-card")).toHaveCount(4);
+    await expect(page.locator(".portfolio-card")).toHaveCount(7);
     await checkOverflow();
 
     await page.getByRole("link", { name: "Read case study" }).first().click();

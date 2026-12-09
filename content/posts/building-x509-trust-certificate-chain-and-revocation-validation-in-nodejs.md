@@ -1,8 +1,8 @@
 ---
 title: "Building x509-trust: Certificate Chain and Revocation Validation in Node.js"
 date: "2026-11-01"
-tags: ["typescript", "nodejs", "x509", "security", "open-source"]
-topic: null
+tags: ["typescript", "nodejs", "x509", "security", "pki"]
+topic: ["Trusted Data Exchange", 2]
 draft: false
 excerpt: "How I built a TypeScript library that combines trusted configuration, certificate-chain validation, CRL/OCSP evidence, and operational controls in Node.js."
 ---
@@ -13,7 +13,7 @@ The application also needs to determine whether the certificate chains to a trus
 
 I encountered these challenges while working with Dr. Mohammad Jafari on implementing the HL7 FHIR UDAP Security Implementation Guide.
 
-That work eventually led me to build [x509-trust](https://github.com/swantrace/x509-trust), an open-source TypeScript library for certificate-chain validation and comprehensive CRL/OCSP revocation checking in Node.js.
+That work eventually led me to build [x509-trust](https://github.com/swantrace/x509-trust), an publicly available TypeScript library for certificate-chain validation and configurable CRL/OCSP revocation checking in Node.js.
 
 Although the initial motivation came from healthcare interoperability, I designed the library as a general-purpose component. It doesn't need to know anything about FHIR, UDAP, or OAuth.
 

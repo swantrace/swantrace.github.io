@@ -42,6 +42,9 @@ export default createRoute((c) =>
         <p className="text-base-content/75 mt-7 max-w-2xl leading-relaxed">
           {cv.summary}
         </p>
+        <p className="text-base-content/65 mt-3 text-sm leading-relaxed">
+          {cv.availability}
+        </p>
         <div className="cv-contact mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
           <a
             className="link link-hover"
@@ -65,6 +68,9 @@ export default createRoute((c) =>
         </a>
         <a className="link link-hover" href="#skills">
           Skills
+        </a>
+        <a className="link link-hover" href="#education">
+          Education
         </a>
         <a className="link link-hover" href="#research">
           Research
@@ -90,7 +96,7 @@ export default createRoute((c) =>
             Work experience
           </h2>
           <span className="text-base-content/50 font-mono text-xs">
-            2017 — 2025
+            2015 — 2025
           </span>
         </div>
         <ExperienceTimeline experiences={cv.experiences} />
@@ -116,6 +122,27 @@ export default createRoute((c) =>
                 ))}
               </ul>
             </div>
+          ))}
+        </div>
+      </section>
+
+      <section
+        id="education"
+        aria-label="Education"
+        className="cv-section border-base-300/60 mt-12 border-t pt-10"
+      >
+        <SectionTitle>Education</SectionTitle>
+        <div className="mt-7 space-y-5">
+          {cv.education.map((entry) => (
+            <article key={entry.institution}>
+              <p className="text-base-content/60 font-mono text-xs">
+                {entry.year}
+              </p>
+              <h3 className="mt-1 text-lg font-semibold">{entry.degree}</h3>
+              <p className="text-base-content/75 text-sm">
+                {entry.institution}
+              </p>
+            </article>
           ))}
         </div>
       </section>

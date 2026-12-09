@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title">
+  <title id="title">Healthcare application</title>
+  <rect width="960" height="600" rx="24" fill="#13253c"/>
+  <path d="M 280 300 H 390 M 570 300 H 680" fill="none" stroke="#80c9c3" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#23445b" stroke="#80c9c3" stroke-width="3">
+    <rect x="80" y="215" width="200" height="170" rx="18"/>
+    <rect x="380" y="215" width="200" height="170" rx="18"/>
+    <rect x="680" y="215" width="200" height="170" rx="18"/>
+  </g>
+  <g fill="#f0f6f6" font-family="system-ui, sans-serif" font-size="23" text-anchor="middle">
+    <text x="180" y="307">User interface</text>
+    <text x="480" y="307">API boundary</text>
+    <text x="780" y="307">Data workflows</text>
+  </g>
+</svg>
