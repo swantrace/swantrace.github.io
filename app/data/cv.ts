@@ -159,21 +159,12 @@ export const cv = {
     {
       id: "backend-apis",
       label: "Backend & APIs",
-      skills: [
-        "Node.js",
-        "REST APIs",
-        "GraphQL / Apollo",
-      ],
+      skills: ["Node.js", "REST APIs", "GraphQL / Apollo"],
     },
     {
       id: "databases",
       label: "Databases & Data",
-      skills: [
-        "SQL",
-        "PostgreSQL",
-        "DynamoDB",
-        "Drizzle ORM",
-      ],
+      skills: ["SQL", "PostgreSQL", "DynamoDB", "Drizzle ORM"],
     },
     {
       id: "cloud-tooling",
