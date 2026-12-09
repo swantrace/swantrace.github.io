@@ -8,13 +8,15 @@ links:
     href: "https://www.npmjs.com/package/x509-trust"
 image: "/images/projects/x509-trust.svg"
 imageAlt: "Abstract certificate chain anchored to a trust boundary, with separate revocation-evidence paths."
-category: "Developer library"
-status: "Standalone library implemented and tested"
+category: "Independent developer library"
+group: independent
+status: "Standalone library published"
 role: "Library design and implementation"
 featured: true
 draft: false
 sourceVisibility: public
-order: 1
+sourceNote: "Source is publicly viewable; the package is currently marked UNLICENSED. No independent security audit or production adoption is established."
+order: 4
 ---
 
 _Building a Policy-Driven X.509 Trust Validation Library_
@@ -23,11 +25,11 @@ _Building a Policy-Driven X.509 Trust Validation Library_
 
 **GitHub:** [https://github.com/swantrace/x509-trust](https://github.com/swantrace/x509-trust)
 
-**Status:** Standalone library implemented and tested. Integration with Sahara's FHIR UDAP implementation is planned.
+**Status:** Standalone library published on npm; automated tests are included. Integration with Sahara's FHIR UDAP implementation is planned.
 
 ## Overview
 
-I built **x509-trust**, an open-source TypeScript library for validating X.509 certificate chains, checking certificate revocation, and applying application-defined trust policies.
+I built **x509-trust**, an publicly available TypeScript library for validating X.509 certificate chains, checking certificate revocation, and applying application-defined trust policies.
 
 The project grew out of my work with Dr. Mohammad Jafari on implementing the HL7 FHIR UDAP Security Implementation Guide. During that work, I encountered an architectural question: how should an application determine which trust policy to apply when more than one trust community may recognize the same certificate authority?
 

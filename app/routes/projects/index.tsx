@@ -5,6 +5,11 @@ import { url } from "../../utils/url";
 
 export default createRoute(async (c) => {
   const projects = await getAllProjects();
+  const groups = [
+    ["professional", "Professional & Client Work"],
+    ["research", "Research & Interoperability"],
+    ["independent", "Independent Projects"],
+  ] as const;
 
   return c.render(
     <main>
@@ -34,10 +39,22 @@ export default createRoute(async (c) => {
         </header>
 
         {projects.length > 0 ? (
-          <div className="space-y-3">
-            {projects.map((project) => (
-              <ProjectCard key={project.slug} {...project} />
-            ))}
+          <div className="space-y-12">
+            {groups.map(([group, label]) => {
+              const entries = projects.filter(
+                (project) => project.group === group
+              );
+              return entries.length > 0 ? (
+                <section key={group} aria-label={label}>
+                  <h2 className="mb-4 text-2xl font-semibold">{label}</h2>
+                  <div className="space-y-3">
+                    {entries.map((project) => (
+                      <ProjectCard key={project.slug} {...project} />
+                    ))}
+                  </div>
+                </section>
+              ) : null;
+            })}
           </div>
         ) : (
           <div className="alert">

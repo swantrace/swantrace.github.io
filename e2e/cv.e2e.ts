@@ -16,7 +16,7 @@ test("CV navigation, theme, research links, and print action work", async ({
   ).toHaveAttribute("aria-current", "page");
   await expect(
     page.getByRole("list", { name: "Work experience" }).locator(":scope > li")
-  ).toHaveCount(6);
+  ).toHaveCount(7);
   const timeline = await page.locator(".timeline").boundingBox();
   const firstRole = await page
     .locator(".timeline article")
@@ -32,11 +32,16 @@ test("CV navigation, theme, research links, and print action work", async ({
   ).toBeVisible();
   await expect(
     page.getByRole("link", { name: "Pediatric Consent on FHIR", exact: false })
-  ).toHaveAttribute("href", /researchgate\.net\/publication\/379145083/);
+  ).toHaveAttribute("href", "https://doi.org/10.1055/a-2291-1482");
   await expect(page.locator("#research")).toContainText(
-    "Research contribution"
+    "Research preprint (SSRN)"
   );
   await expect(page.locator("#skills")).not.toContainText("OpenID Connect");
+  await expect(page.locator("#education")).toContainText(
+    "Master of Computer Science"
+  );
+  await expect(page.locator("#experience")).toContainText("Aug 2024");
+  await expect(page.locator("#experience")).not.toContainText("Dec 2024");
 
   const theme = page.getByRole("checkbox", { name: "Dark theme" });
   await theme.check();
@@ -77,7 +82,7 @@ test("the resume remains readable without JavaScript", async ({ browser }) => {
   ).toBeVisible();
   await expect(
     page.getByRole("list", { name: "Work experience" }).locator(":scope > li")
-  ).toHaveCount(6);
+  ).toHaveCount(7);
   await expect(
     page.getByRole("heading", { name: "Technical skills", exact: true })
   ).toBeVisible();

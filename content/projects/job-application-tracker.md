@@ -1,17 +1,18 @@
 ---
 title: "Job Application Tracker"
-description: "A local-first application connecting job tracking, evidence-based AI analysis, human review, and traceable resume and cover-letter generation."
+description: "A locally run application connecting job tracking, evidence-based AI analysis, human review, and traceable resume and cover-letter generation."
 tags: ["TypeScript", "Bun", "HonoX", "htmx", "SQLite", "Drizzle", "Bunqueue", "Zod"]
 github: "https://github.com/swantrace/job-hunting"
 image: "/images/projects/job-application-tracker.svg"
 imageAlt: "Abstract job documents moving through analysis and review into a generated document."
-category: "AI workflow application"
+category: "Independent AI workflow application"
+group: independent
 status: "Active personal project"
 role: "Product design and full-stack development"
-featured: true
+featured: false
 draft: false
 sourceVisibility: public
-order: 3
+order: 6
 ---
 
 ## At a glance

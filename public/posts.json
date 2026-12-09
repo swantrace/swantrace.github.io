@@ -8,9 +8,12 @@
       "nodejs",
       "x509",
       "security",
-      "open-source"
+      "pki"
     ],
-    "topic": null,
+    "topic": [
+      "Trusted Data Exchange",
+      2
+    ],
     "draft": false,
     "excerpt": "How I built a TypeScript library that combines trusted configuration, certificate-chain validation, CRL/OCSP evidence, and operational controls in Node.js."
   },
@@ -25,7 +28,10 @@
       "x509",
       "security"
     ],
-    "topic": null,
+    "topic": [
+      "Trusted Data Exchange",
+      1
+    ],
     "draft": false,
     "excerpt": "An architectural proposal for preserving trust-community context between UDAP discovery and registration when communities share certificate authorities."
   }

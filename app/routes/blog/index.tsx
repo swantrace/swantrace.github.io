@@ -25,7 +25,7 @@ export default createRoute(async (c) => {
       <title>Blog</title>
       <meta
         name="description"
-        content="Thoughts, tutorials, and insights on web development, technology, and more."
+        content="Technical articles on healthcare interoperability, trusted data exchange, and practical software engineering."
       />
       <div className="py-8">
         <nav className="mb-6">
@@ -42,8 +42,9 @@ export default createRoute(async (c) => {
             Blog
           </h1>
           <p className="text-base-content/70 text-lg leading-relaxed">
-            Thoughts, tutorials, and insights on web development, technology,
-            and more.
+            Technical articles on healthcare interoperability, trusted data
+            exchange, and practical software engineering. Engineering notes will
+            be published separately as they are reviewed.
           </p>
         </header>
 

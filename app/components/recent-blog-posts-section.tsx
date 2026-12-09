@@ -6,7 +6,7 @@ export const RecentBlogPostsSection = ({ posts }: { posts: PostMeta[] }) => {
   return (
     <section id="blog" className="mb-14">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <SectionTitle>Latest from the blog</SectionTitle>
+        <SectionTitle>Selected Technical Writing</SectionTitle>
         <a
           href={url("/blog")}
           className="link link-hover text-base-content/65 text-sm"
