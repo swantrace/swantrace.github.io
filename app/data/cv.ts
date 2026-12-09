@@ -6,7 +6,7 @@ export const cv = {
   summary:
     "I build web applications, APIs, and integration solutions using TypeScript, React, and Node.js. My background spans commercial healthcare and e-commerce applications, FHIR-based research, and consent-aware health data exchange.",
   availability:
-    "Canadian citizen · Open to relocation across Canada · Expected on-site or hybrid availability from early April 2027; earlier remote start subject to employer requirements."
+    "Canadian citizen · Open to relocation across Canada · Expected on-site or hybrid availability from early April 2027; earlier remote start subject to employer requirements.",
   experiences: [
     {
       id: "shift",

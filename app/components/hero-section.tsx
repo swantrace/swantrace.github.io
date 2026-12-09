@@ -22,8 +22,8 @@ export const HeroSection = () => {
             {cv.summary}
           </p>
           <p className="text-base-content/75 mt-3 max-w-2xl leading-relaxed">
-            I'm particularly interested in building reliable software and
-            making healthcare systems work together securely.
+            I'm particularly interested in building reliable software and making
+            healthcare systems work together securely.
           </p>
           <p className="text-base-content/60 mt-3 text-sm leading-relaxed sm:text-base">
             {cv.availability}

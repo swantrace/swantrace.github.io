@@ -43,8 +43,8 @@ export default createRoute(async (c) => {
           </h1>
           <p className="text-base-content/70 text-lg leading-relaxed">
             Technical articles on healthcare interoperability, trusted data
-            exchange, and practical software engineering. Engineering notes
-            will be published separately as they are reviewed.
+            exchange, and practical software engineering. Engineering notes will
+            be published separately as they are reviewed.
           </p>
         </header>
 
